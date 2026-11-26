@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galatasaray ve Fenerbahçe Kazandı, Real Madrid Başkanının Düşünceli Olduğu Görüldü | Ofsayt Postası</title>
+<meta name="description" content="Mizah amaçlı kurgusal spor haberi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14161c;
+    --paper:#f6f3ee;
+    --card:#ffffff;
+    --red:#d7262e;
+    --navy:#0f1d3a;
+    --muted:#6b6f78;
+    --line:#e2ddd4;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font-family:"Source Serif 4",Georgia,serif;line-height:1.65}
+  a{color:inherit;text-decoration:none}
+
+  /* Üst bant */
+  .satire-bar{background:#ffd84d;color:#3a2e00;font:600 13px/1.4 Inter,sans-serif;text-align:center;padding:6px 12px}
+  .topline{background:var(--navy);color:#cfd6e6;font:12px Inter,sans-serif}
+  .topline .wrap{display:flex;justify-content:space-between;padding:6px 20px}
+
+  header.masthead{background:var(--navy);color:#fff;border-bottom:4px solid var(--red)}
+  .masthead .wrap{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;gap:20px;flex-wrap:wrap}
+  .logo{font-family:Oswald,sans-serif;font-weight:700;font-size:38px;letter-spacing:.5px;line-height:1}
+  .logo span{color:var(--red)}
+  .logo small{display:block;font:500 11px Inter,sans-serif;letter-spacing:2px;color:#9fb0d0;margin-top:4px;text-transform:uppercase}
+  nav ul{display:flex;gap:22px;list-style:none;font:600 14px Inter,sans-serif;text-transform:uppercase;flex-wrap:wrap}
+  nav a{opacity:.85}
+  nav a:hover,nav a.active{opacity:1;color:#ffb3b6}
+
+  .wrap{max-width:1180px;margin:0 auto}
+
+  /* Son dakika bandı */
+  .ticker{background:var(--red);color:#fff;font:600 14px Inter,sans-serif;overflow:hidden;white-space:nowrap}
+  .ticker .wrap{display:flex;align-items:center}
+  .ticker .label{background:#a3161d;padding:9px 16px;text-transform:uppercase;letter-spacing:1px;flex-shrink:0}
+  .ticker .track{overflow:hidden;flex:1}
+  .ticker .move{display:inline-block;padding-left:100%;animation:scroll 38s linear infinite}
+  .ticker .move span{margin-right:60px}
+  @keyframes scroll{to{transform:translateX(-100%)}}
+
+  /* Yerleşim */
+  main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:36px;padding:32px 20px 60px}
+  @media (max-width:900px){main .wrap{grid-template-columns:1fr}}
+
+  .crumbs{font:600 12px Inter,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:14px}
+  .crumbs b{color:var(--red)}
+  .tag{display:inline-block;background:var(--ink);color:#ffd84d;font:700 11px Inter,sans-serif;letter-spacing:1.5px;padding:3px 8px;margin-left:8px;vertical-align:middle}
+
+  h1{font-family:Oswald,sans-serif;font-weight:700;font-size:clamp(30px,4.6vw,50px);line-height:1.08;letter-spacing:-.3px;margin-bottom:16px}
+  .spot{font-size:21px;line-height:1.5;color:#333842;margin-bottom:22px}
+
+  .byline{display:flex;align-items:center;gap:14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:26px;font-family:Inter,sans-serif}
+  .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--navy),#2c4a8a);color:#fff;display:grid;place-items:center;font:700 17px Oswald,sans-serif;flex-shrink:0}
+  .byline .who{font-weight:700;font-size:15px}
+  .byline .role{font-size:13px;color:var(--muted)}
+  .byline .meta{margin-left:auto;text-align:right;font-size:12.5px;color:var(--muted)}
+
+  figure{margin-bottom:28px}
+  figure svg{display:block;width:100%;height:auto;background:#1b2440}
+  figcaption{font:13px/1.5 Inter,sans-serif;color:var(--muted);padding:8px 2px;border-bottom:1px solid var(--line)}
+
+  article p{font-size:19px;margin-bottom:20px}
+  article p:first-of-type::first-letter{font-family:Oswald,sans-serif;float:left;font-size:72px;line-height:.9;padding:6px 10px 0 0;color:var(--red)}
+  article h2{font-family:Oswald,sans-serif;font-size:26px;margin:34px 0 12px}
+
+  blockquote{border-left:6px solid var(--red);background:var(--card);padding:20px 24px;margin:30px 0;font-size:24px;font-style:italic;line-height:1.4}
+  blockquote cite{display:block;font:600 13px Inter,sans-serif;font-style:normal;color:var(--muted);margin-top:10px}
+
+  .factbox{background:var(--navy);color:#e8ecf5;padding:22px 24px;margin:30px 0}
+  .factbox h3{font:700 14px Inter,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#ffd84d;margin-bottom:12px}
+  .factbox ul{list-style:none;font:15.5px/1.55 Inter,sans-serif}
+  .factbox li{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+  .factbox li:last-child{border:0}
+  .factbox li b{color:#fff}
+
+  .share{display:flex;gap:10px;margin-top:30px;font:600 13px Inter,sans-serif}
+  .share button{border:1px solid var(--line);background:var(--card);padding:9px 14px;cursor:pointer;font:inherit}
+  .share button:hover{border-color:var(--ink)}
+
+  /* Kenar çubuğu */
+  aside section{background:var(--card);border-top:4px solid var(--ink);padding:18px 20px;margin-bottom:24px}
+  aside h4{font:700 15px Oswald,sans-serif;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px}
+  .popular ol{list-style:none;counter-reset:n}
+  .popular li{counter-increment:n;display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font:600 15px/1.35 Inter,sans-serif}
+  .popular li:last-child{border:0}
+  .popular li::before{content:counter(n);font:700 26px/1 Oswald,sans-serif;color:var(--red);min-width:22px}
+
+  .poll p{font:600 15px/1.4 Inter,sans-serif;margin-bottom:12px}
+  .poll button{display:block;width:100%;text-align:left;position:relative;overflow:hidden;border:1px solid var(--line);background:#faf8f4;padding:10px 12px;margin-bottom:8px;font:14px Inter,sans-serif;cursor:pointer}
+  .poll button:hover{border-color:var(--ink)}
+  .poll .bar{position:absolute;inset:0 auto 0 0;background:rgba(215,38,46,.15);width:0;transition:width .6s ease}
+  .poll .txt{position:relative;display:flex;justify-content:space-between;gap:8px}
+  .poll .note{font:12px Inter,sans-serif;color:var(--muted);margin-top:6px}
+
+  .ad{background:repeating-linear-gradient(45deg,#efe9df,#efe9df 10px,#e8e1d5 10px,#e8e1d5 20px);text-align:center;padding:28px 16px;font:600 13px Inter,sans-serif;color:#7a705f;border:0!important}
+  .ad b{display:block;font:700 22px Oswald,sans-serif;color:var(--ink);margin:6px 0}
+
+  footer{background:var(--ink);color:#a9adb6;font:13px/1.6 Inter,sans-serif}
+  footer .wrap{padding:28px 20px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer .disc{max-width:640px}
+  footer .disc b{color:#ffd84d}
+</style>
+</head>
+<body>
+
+<div class="satire-bar">⚠️ Bu bir mizah sayfasıdır. Haber, yazar, uzman ve tüm olaylar tamamen kurgudur.</div>
+
+<div class="topline"><div class="wrap"><span>Perşembe, 26 Kasım 2026</span><span>İstanbul 14°C · Madrid: Bulutlu ve düşünceli</span></div></div>
+
+<header class="masthead">
+  <div class="wrap">
+    <a href="#" class="logo">OFSAYT<span>POSTASI</span><small>Hakemden önce biz gördük</small></a>
+    <nav>
+      <ul>
+        <li><a href="#">Futbol</a></li>
+        <li><a href="#" class="active">Şampiyonlar Ligi</a></li>
+        <li><a href="#">Basketbol</a></li>
+        <li><a href="#">Transfer Dedikodusu</a></li>
+        <li><a href="#">Yorum</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="ticker">
+  <div class="wrap">
+    <div class="label">Son Dakika</div>
+    <div class="track"><div class="move">
+      <span>● Madrid'de bir başkanın derin bir nefes aldığı iddia edildi</span>
+      <span>● İspanyol yorumcular "Kadıköy" kelimesini doğru telaffuz etmek için kursa başladı</span>
+      <span>● Bernabéu çevresinde çay ocağı açılacağı söylentisi yalanlanmadı</span>
+      <span>● Avrupa'da "Bu Türkler nasıl yapıyor?" araması rekor kırdı</span>
+    </div></div>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+    <div>
+      <div class="crumbs">Futbol › <b>Şampiyonlar Ligi</b> <span class="tag">HİCİV</span></div>
+
+      <h1>Galatasaray ve Fenerbahçe Kazandı, Real Madrid Başkanının Düşünceli Olduğu Görüldü</h1>
+
+      <p class="spot">Türk temsilcilerinin Avrupa'da gülen yüzle geçirdiği gecenin ardından Madrid'de olağandışı bir sessizlik hâkim. İspanyol basınından bir uzmana göre başkan, akşam yemeğinde tatlıyı bile geri çevirdi.</p>
+
+      <div class="byline">
+        <div class="avatar">CU</div>
+        <div>
+          <div class="who">Cemil Uzatmaoğlu</div>
+          <div class="role">Avrupa Futbolu ve Derin Bakışlar Muhabiri</div>
+        </div>
+        <div class="meta">26.11.2026 · 09:41<br>Okuma süresi: 3 dk</div>
+      </div>
+
+      <figure>
+        <svg viewBox="0 0 800 440" role="img" aria-label="Pencereden dışarı bakan takım elbiseli bir adamın arkadan silueti, temsili çizim">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2a3a6b"/>
+              <stop offset="1" stop-color="#e07a4f"/>
+            </linearGradient>
+            <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1b2440"/>
+              <stop offset="1" stop-color="#111729"/>
+            </linearGradient>
+          </defs>
+          <rect width="800" height="440" fill="url(#wall)"/>
+          <!-- pencere -->
+          <rect x="250" y="40" width="420" height="300" fill="url(#sky)"/>
+          <circle cx="560" cy="250" r="38" fill="#ffcf7a" opacity=".9"/>
+          <!-- uzak şehir silueti -->
+          <path d="M250 300 L290 300 L290 270 L320 270 L320 285 L360 285 L360 250 L385 250 L385 290 L430 290 L430 262 L470 262 L470 295 L520 295 L520 275 L560 275 L560 300 L610 300 L610 268 L640 268 L640 300 L670 300 L670 340 L250 340 Z" fill="#1d2747" opacity=".85"/>
+          <!-- pencere çerçevesi -->
+          <rect x="250" y="40" width="420" height="300" fill="none" stroke="#0b1020" stroke-width="12"/>
+          <line x1="460" y1="40" x2="460" y2="340" stroke="#0b1020" stroke-width="8"/>
+          <line x1="250" y1="190" x2="670" y2="190" stroke="#0b1020" stroke-width="8"/>
+          <!-- düşünce balonu -->
+          <circle cx="300" cy="150" r="7" fill="#fff" opacity=".9"/>
+          <circle cx="280" cy="120" r="11" fill="#fff" opacity=".9"/>
+          <ellipse cx="200" cy="72" rx="105" ry="48" fill="#fff"/>
+          <circle cx="160" cy="72" r="20" fill="#f2b600"/>
+          <path d="M160 52 A20 20 0 0 1 160 92 Z" fill="#a4111a"/>
+          <circle cx="240" cy="72" r="20" fill="#f6d000"/>
+          <path d="M240 52 A20 20 0 0 1 240 92 Z" fill="#14285a"/>
+          <text x="200" y="83" text-anchor="middle" font-family="Oswald, sans-serif" font-size="30" font-weight="700" fill="#14161c">?</text>
+          <!-- masa -->
+          <rect x="0" y="372" width="800" height="68" fill="#0a0e1a"/>
+          <!-- siluet: arkadan adam -->
+          <g fill="#05070d">
+            <ellipse cx="420" cy="196" rx="34" ry="40"/>
+            <rect x="404" y="226" width="32" height="22"/>
+            <path d="M330 372 C330 300 350 252 420 246 C490 252 510 300 510 372 Z"/>
+            <!-- çeneye dayalı el (düşünen poz) -->
+            <path d="M488 300 C505 270 470 240 452 228 L446 238 C462 252 486 272 474 296 Z"/>
+          </g>
+          <!-- masa üstü fincan -->
+          <rect x="590" y="345" width="28" height="30" rx="3" fill="#c9c2b4"/>
+          <path d="M618 352 q14 4 0 16" fill="none" stroke="#c9c2b4" stroke-width="4"/>
+          <path d="M598 336 q4 -8 0 -16 M608 336 q4 -8 0 -16" stroke="#c9c2b4" stroke-width="2" fill="none" opacity=".6"/>
+        </svg>
+        <figcaption>Temsili çizim: Uzmana göre başkan, pencereden saatlerce doğuya baktı. Kahve soğudu. (Ofsayt Postası İllüstrasyon Servisi)</figcaption>
+      </figure>
+
+      <article>
+        <p>Şampiyonlar Ligi'nde Galatasaray ve Fenerbahçe'nin aynı gece galibiyet sevinci yaşaması Türkiye'de kutlamalarla karşılanırken, gözler bir anda yaklaşık 3.500 kilometre batıya, Madrid'e çevrildi. İspanyol medyasında uzun yıllardır Real Madrid'i takip eden ve adının açıklanmasını istemeyen bir uzmana göre, kulüp başkanı maçların ardından "alışılmadık derecede düşünceli" bir görüntü çizdi.</p>
+
+        <p>Uzmanın aktardığına göre başkan, gece yarısına doğru ofisinde yalnız kaldı ve uzun süre pencereden dışarı baktı. Ancak dikkat çeken detay, bakışların Bernabéu'ya değil, doğuya, yani kabaca İstanbul istikametine dönük olmasıydı. Uzman bunu "coğrafi bir farkındalık anı" olarak yorumladı.</p>
+
+        <blockquote>
+          "Başkanı bu kadar sessiz en son, bir transferin son gün kaçtığı zaman görmüştük. Bu sefer sessizliğin içinde bir soru vardı."
+          <cite>— İspanyol medyasında görev yapan bir uzman</cite>
+        </blockquote>
+
+        <h2>Haritada iki daire</h2>
+
+        <p>Aynı kaynağa göre başkanın masasındaki eski Avrupa haritasında İstanbul'un etrafına bir değil, iki ayrı daire çizildiği gözlemlendi. Dairelerden birinin sarı-kırmızı, diğerinin sarı-lacivert kalemle çizildiği iddia edilse de uzman, "Işık loştu, renkler konusunda yemin edemem" diyerek temkinli davrandı.</p>
+
+        <p>Kulüp koridorlarında da benzer bir hava estiği belirtiliyor. Uzmana göre bazı çalışanlar, sabah kahvesi sırasında "Bu Türkler nasıl yapıyor?" sorusunu fısıltıyla tartıştı. Bir başka iddiaya göre kulübün analiz departmanı, Türk takımlarının maç videolarını "eğitim amaçlı" izlemeye başladı ve en çok geri sarılan sahnenin tribün koreografileri olduğu ortaya çıktı.</p>
+
+        <div class="factbox">
+          <h3>Uzmana Göre Gecenin Kronolojisi</h3>
+          <ul>
+            <li><b>22:58</b> — Son düdük. Başkan telefonunu ters çevirip masaya koydu.</li>
+            <li><b>23:15</b> — Tatlı servisi geri çevrildi. Mutfakta panik.</li>
+            <li><b>23:40</b> — Pencere önünde 47 dakikalık kesintisiz bakış.</li>
+            <li><b>00:27</b> — Haritaya iki daire çizildi.</li>
+            <li><b>01:03</b> — Bir asistan "Simit nedir?" diye internette arama yaptı.</li>
+          </ul>
+        </div>
+
+        <h2>"Düşünceli" mi, "endişeli" mi?</h2>
+
+        <p>İspanyol basınında bu ruh hâlinin nasıl tanımlanması gerektiği de tartışma konusu oldu. Uzman, "endişeli" kelimesinin fazla dramatik kaçacağını, "düşünceli"nin ise durumu en iyi özetleyen ifade olduğunu söyledi. "Başkan endişelenmez, sadece uzun uzun düşünür. Fark, kahvenin soğuma süresinde gizli" diyen uzman, bu gecenin kahvesinin "tamamen soğuduğunu" da sözlerine ekledi.</p>
+
+        <p>Öte yandan uzman, Madrid'deki bu sessizliğin kısa sürebileceği uyarısını da yaptı. "Real Madrid bir şeyi düşündüyse, genellikle sonunda onu satın almaya çalışır" diyen uzmanın bu sözleri, Türk taraftarlar arasında hem gurur hem de hafif bir tedirginlik yarattı.</p>
+
+        <p>Kulüpten konuyla ilgili resmî bir açıklama gelmedi. Ancak uzman, ertesi sabah başkanın ofisinden çıkarken "hafifçe gülümsediğini" ve bunun da "en az iki farklı anlama gelebileceğini" belirterek analizini tamamladı.</p>
+      </article>
+
+      <div class="share">
+        <button onclick="copyLink(this)">🔗 Bağlantıyı kopyala</button>
+        <button onclick="this.textContent='✓ Başkana iletildi (değil)'">📨 Madrid'e gönder</button>
+      </div>
+    </div>
+
+    <aside>
+      <section class="popular">
+        <h4>En Çok Okunanlar</h4>
+        <ol>
+          <li><a href="#">Madrid'de çay bardağı satışları bir gecede %300 arttı</a></li>
+          <li><a href="#">İspanyol taraftarlar "Cimbom" ve "Sarı Kanarya" kelimelerini aynı anda Google'da aradı</a></li>
+          <li><a href="#">Analiz: Bir başkan pencereden ne kadar süre bakarsa düşünceli sayılır?</a></li>
+          <li><a href="#">Uzmanlar uyardı: Avrupa'da "Türk gecesi" sendromu yayılıyor</a></li>
+          <li><a href="#">Bernabéu yakınında "Kumpir" tabelası görüldüğü iddiası</a></li>
+        </ol>
+      </section>
+
+      <section class="poll">
+        <h4>Okur Anketi</h4>
+        <p>Sizce Real Madrid başkanı o gece ne düşünüyordu?</p>
+        <div id="poll">
+          <button data-v="38"><span class="bar"></span><span class="txt"><span>Türk futbolunun yükselişini</span><span class="pct"></span></span></button>
+          <button data-v="27"><span class="bar"></span><span class="txt"><span>Kimi transfer edeceğini</span><span class="pct"></span></span></button>
+          <button data-v="21"><span class="bar"></span><span class="txt"><span>Tatlıyı neden reddettiğini</span><span class="pct"></span></span></button>
+          <button data-v="14"><span class="bar"></span><span class="txt"><span>Hiçbir şey, sadece yorgundu</span><span class="pct"></span></span></button>
+        </div>
+        <div class="note" id="pollNote">Oy vermek için bir seçeneğe tıklayın.</div>
+      </section>
+
+      <section class="ad">
+        REKLAM
+        <b>Düşünceli misiniz?</b>
+        Pencere kenarı koltuklarında Şampiyonlar Ligi indirimi!
+      </section>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="disc"><b>Ofsayt Postası</b> gerçek bir yayın organı değildir. Bu sayfa tamamen <b>mizah ve hiciv</b> amacıyla hazırlanmıştır; yazar, uzman, alıntılar ve anlatılan olaylar kurgudur ve gerçek kişi ya da kurumların görüş veya davranışlarını yansıtmaz.</div>
+    <div>© 2026 Ofsayt Postası<br>Hakem kararlarına itiraz edilmez.</div>
+  </div>
+</footer>
+
+<script>
+  function copyLink(btn){
+    const done = () => { btn.textContent = '✓ Kopyalandı'; };
+    try {
+      navigator.clipboard.writeText(location.href).then(done, done);
+    } catch (e) { done(); }
+  }
+
+  (function(){
+    const poll = document.getElementById('poll');
+    const note = document.getElementById('pollNote');
+    let voted = false;
+    poll.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (voted) return;
+        voted = true;
+        poll.querySelectorAll('button').forEach(b => {
+          let v = parseInt(b.dataset.v, 10);
+          if (b === btn) v += 3;
+          b.querySelector('.bar').style.width = v + '%';
+          b.querySelector('.pct').textContent = '%' + v;
+          b.style.cursor = 'default';
+        });
+        btn.style.borderColor = '#d7262e';
+        note.textContent = 'Teşekkürler! Sonuçlar bilimsel değildir, tıpkı haberin kendisi gibi.';
+      });
+    });
+  })();
+</script>
+</body>
+</html>
